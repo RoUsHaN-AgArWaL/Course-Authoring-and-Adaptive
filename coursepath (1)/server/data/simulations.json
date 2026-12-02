@@ -1,0 +1,2815 @@
+[
+  {
+    "id": "simulation-6f34e051",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-29T07:33:04.132Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "module-1793519095196",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-1793519138628",
+      "edge-1793519155016",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "UNIT1 - LEARN HTML",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · LEARN CSS AND ITS COMPONENTS",
+        "type": "Lesson"
+      },
+      {
+        "id": "module-1793519095196",
+        "title": "Learn Javascripts and its methods",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Practice and quiz",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Make projects with html, CSS , js",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Learn More about JS and Learn bootstrap",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "MAKE PROJECTS",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to UNIT1 - LEARN HTML.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · LEARN CSS AND ITS COMPONENTS.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "module-1793519095196",
+        "text": "No rule matched, so the default connection continues to Learn Javascripts and its methods.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793519095196",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Practice and quiz.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Make projects with html, CSS , js.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Learn More about JS and Learn bootstrap.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to MAKE PROJECTS.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-2e65ba25",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-5b8d2b49",
+    "createdAt": "2026-11-28T16:31:59.746Z",
+    "learnerName": "roushan",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "module-1793519095196",
+      "assessment",
+      "advanced",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-1793519138628",
+      "edge-1793519155016",
+      "edge-assessment-advanced",
+      "edge-advanced-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "UNIT1 - LEARN HTML",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · LEARN CSS AND ITS COMPONENTS",
+        "type": "Lesson"
+      },
+      {
+        "id": "module-1793519095196",
+        "title": "Learn Javascripts and its methods",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Practice and quiz",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Learn bootstrap",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "MAKE PROJECTS",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to UNIT1 - LEARN HTML.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · LEARN CSS AND ITS COMPONENTS.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "module-1793519095196",
+        "text": "No rule matched, so the default connection continues to Learn Javascripts and its methods.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793519095196",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Practice and quiz.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 79) → Learn bootstrap.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to MAKE PROJECTS.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-74fc9461",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-28T16:30:30.283Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "module-1793519095196",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-1793519138628",
+      "edge-1793519155016",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "UNIT1 - LEARN HTML",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · LEARN CSS AND ITS COMPONENTS",
+        "type": "Lesson"
+      },
+      {
+        "id": "module-1793519095196",
+        "title": "Learn Javascripts and its methods",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Practice and quiz",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Make projects with html, CSS , js",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Learn More about JS and Learn bootstrap",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "MAKE PROJECTS",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to UNIT1 - LEARN HTML.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · LEARN CSS AND ITS COMPONENTS.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "module-1793519095196",
+        "text": "No rule matched, so the default connection continues to Learn Javascripts and its methods.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793519095196",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Practice and quiz.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Make projects with html, CSS , js.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Learn More about JS and Learn bootstrap.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to MAKE PROJECTS.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-01a5ddea",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-maya",
+    "createdAt": "2026-11-01T07:54:48.333Z",
+    "learnerName": "Riya Verma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "module-1793519095196",
+      "assessment",
+      "advanced",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-1793519138628",
+      "edge-1793519155016",
+      "edge-assessment-advanced",
+      "edge-advanced-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "UNIT1 - LEARN HTML",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · LEARN CSS AND ITS COMPONENTS",
+        "type": "Lesson"
+      },
+      {
+        "id": "module-1793519095196",
+        "title": "Learn Javascripts and its methods",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Practice and quiz",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Learn bootstrap",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "MAKE PROJECTS",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to UNIT1 - LEARN HTML.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · LEARN CSS AND ITS COMPONENTS.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "module-1793519095196",
+        "text": "No rule matched, so the default connection continues to Learn Javascripts and its methods.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793519095196",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Practice and quiz.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 86) → Learn bootstrap.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to MAKE PROJECTS.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-a7f87133",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-liam",
+    "createdAt": "2026-11-01T07:54:34.145Z",
+    "learnerName": "Meera Singh",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "module-1793519095196",
+      "assessment",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-1793519138628",
+      "edge-1793519155016",
+      "edge-assessment-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "UNIT1 - LEARN HTML",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · LEARN CSS AND ITS COMPONENTS",
+        "type": "Lesson"
+      },
+      {
+        "id": "module-1793519095196",
+        "title": "Learn Javascripts and its methods",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Practice and quiz",
+        "type": "Quiz"
+      },
+      {
+        "id": "practice",
+        "title": "Learn More about JS and Learn bootstrap",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "MAKE PROJECTS",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-mid-score",
+        "priority": 2,
+        "sourceModuleId": "assessment",
+        "name": "Route to practice",
+        "field": "quizScore",
+        "operator": "between",
+        "value": [
+          40,
+          69
+        ],
+        "targetModuleId": "practice",
+        "rationale": "A developing score is ready for hands-on practice.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to UNIT1 - LEARN HTML.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · LEARN CSS AND ITS COMPONENTS.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "module-1793519095196",
+        "text": "No rule matched, so the default connection continues to Learn Javascripts and its methods.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793519095196",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Practice and quiz.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "practice",
+        "text": "Route to practice: quiz score is between 40 and 69 (learner: 56) → Learn More about JS and Learn bootstrap.",
+        "ruleId": "rule-mid-score"
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to MAKE PROJECTS.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-e08a4203",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:54:16.115Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "module-1793519095196",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-1793519138628",
+      "edge-1793519155016",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "UNIT1 - LEARN HTML",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · LEARN CSS AND ITS COMPONENTS",
+        "type": "Lesson"
+      },
+      {
+        "id": "module-1793519095196",
+        "title": "Learn Javascripts and its methods",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Practice and quiz",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Make projects with html, CSS , js",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Learn More about JS and Learn bootstrap",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "MAKE PROJECTS",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to UNIT1 - LEARN HTML.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · LEARN CSS AND ITS COMPONENTS.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "module-1793519095196",
+        "text": "No rule matched, so the default connection continues to Learn Javascripts and its methods.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793519095196",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Practice and quiz.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Make projects with html, CSS , js.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Learn More about JS and Learn bootstrap.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to MAKE PROJECTS.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-1ae1b4fa",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:37:46.575Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-325e8def",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-cc4244de",
+    "createdAt": "2026-11-01T07:35:54.188Z",
+    "learnerName": "hhh",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503",
+      "module-1793518383941"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652",
+      "edge-1793518450984"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "Quiz"
+      },
+      {
+        "id": "module-1793518383941",
+        "title": "LESS THAN 25",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 24) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      },
+      {
+        "from": "module-1793517583503",
+        "to": "module-1793518383941",
+        "text": "No rule matched, so the default connection continues to LESS THAN 25.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "LESS THAN 25",
+    "validationWarnings": [
+      "The graph contains a cycle."
+    ],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-76d9ae60",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-maya",
+    "createdAt": "2026-11-01T07:32:21.489Z",
+    "learnerName": "Riya Verma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "advanced",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-advanced",
+      "edge-advanced-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Extension · Problem Solving",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 86) → Extension · Problem Solving.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-6fcdbc14",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:30:23.965Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-d9652c0f",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-liam",
+    "createdAt": "2026-11-01T07:30:20.975Z",
+    "learnerName": "Meera Singh",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-mid-score",
+        "priority": 2,
+        "sourceModuleId": "assessment",
+        "name": "Route to practice",
+        "field": "quizScore",
+        "operator": "between",
+        "value": [
+          40,
+          69
+        ],
+        "targetModuleId": "practice",
+        "rationale": "A developing score is ready for hands-on practice.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "practice",
+        "text": "Route to practice: quiz score is between 40 and 69 (learner: 56) → Programming Lab Practice.",
+        "ruleId": "rule-mid-score"
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-1c06af9e",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:30:16.318Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-af5c366a",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:27:15.815Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-8261dd34",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-50559a00",
+    "createdAt": "2026-11-01T07:27:11.061Z",
+    "learnerName": "hlo",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "advanced",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-advanced",
+      "edge-advanced-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Extension · Problem Solving",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 99) → Extension · Problem Solving.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-609d2c70",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-liam",
+    "createdAt": "2026-11-01T07:27:07.029Z",
+    "learnerName": "Meera Singh",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-mid-score",
+        "priority": 2,
+        "sourceModuleId": "assessment",
+        "name": "Route to practice",
+        "field": "quizScore",
+        "operator": "between",
+        "value": [
+          40,
+          69
+        ],
+        "targetModuleId": "practice",
+        "rationale": "A developing score is ready for hands-on practice.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "practice",
+        "text": "Route to practice: quiz score is between 40 and 69 (learner: 56) → Programming Lab Practice.",
+        "ruleId": "rule-mid-score"
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-2ccc5fd3",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:26:57.027Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-11315648",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:25:51.559Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-e95eb0da",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:25:50.443Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-f3cbf58a",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-ava",
+    "createdAt": "2026-11-01T07:23:12.055Z",
+    "learnerName": "Aarav Sharma",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "revision",
+      "practice",
+      "end",
+      "module-1793517583503"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-revision",
+      "edge-revision-practice",
+      "edge-practice-end",
+      "edge-1793517591652"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "revision",
+        "title": "Academic Support Lab",
+        "type": "Revision"
+      },
+      {
+        "id": "practice",
+        "title": "Programming Lab Practice",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "COMPLETED",
+        "type": "Revision"
+      },
+      {
+        "id": "module-1793517583503",
+        "title": "FINAL TEST",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-low-score",
+        "priority": 1,
+        "sourceModuleId": "assessment",
+        "name": "Route to revision",
+        "field": "quizScore",
+        "operator": "lt",
+        "value": 40,
+        "targetModuleId": "revision",
+        "rationale": "A score below 40 benefits from a guided concept review.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "revision",
+        "text": "Route to revision: quiz score is below 40 (learner: 28) → Academic Support Lab.",
+        "ruleId": "rule-low-score"
+      },
+      {
+        "from": "revision",
+        "to": "practice",
+        "text": "No rule matched, so the default connection continues to Programming Lab Practice.",
+        "ruleId": null
+      },
+      {
+        "from": "practice",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to COMPLETED.",
+        "ruleId": null
+      },
+      {
+        "from": "end",
+        "to": "module-1793517583503",
+        "text": "No rule matched, so the default connection continues to FINAL TEST.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "FINAL TEST",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-2edc54c6",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-50559a00",
+    "createdAt": "2026-10-26T17:13:40.605Z",
+    "learnerName": "hlo",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "advanced",
+      "end"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-advanced",
+      "edge-advanced-end"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Extension · Problem Solving",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "Course Complete",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 99) → Extension · Problem Solving.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to Course Complete.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "Course Complete",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-4df15fd6",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-50559a00",
+    "createdAt": "2026-10-26T17:13:07.623Z",
+    "learnerName": "hlo",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "advanced",
+      "end"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-advanced",
+      "edge-advanced-end"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Extension · Problem Solving",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "Course Complete",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 80) → Extension · Problem Solving.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to Course Complete.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "Course Complete",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-ff4c639d",
+    "courseId": "course-dc9bc77f",
+    "learnerId": "learner-50559a00",
+    "createdAt": "2026-10-26T17:09:34.443Z",
+    "learnerName": "hlo",
+    "routeNodeIds": [],
+    "selectedEdgeIds": [],
+    "route": [],
+    "matchedRules": [],
+    "reasons": [],
+    "warnings": [
+      "Simulation could not start because the graph has no Start module."
+    ],
+    "finalDestination": "Not reached",
+    "validationWarnings": [
+      "Missing Start module."
+    ],
+    "stepLimitReached": false
+  },
+  {
+    "id": "simulation-3ae7297f",
+    "courseId": "course-intro-programming",
+    "learnerId": "learner-50559a00",
+    "createdAt": "2026-10-26T17:08:08.965Z",
+    "learnerName": "hlo",
+    "routeNodeIds": [
+      "start",
+      "introduction",
+      "basics",
+      "assessment",
+      "advanced",
+      "end"
+    ],
+    "selectedEdgeIds": [
+      "edge-start-intro",
+      "edge-intro-basics",
+      "edge-basics-assessment",
+      "edge-assessment-advanced",
+      "edge-advanced-end"
+    ],
+    "route": [
+      {
+        "id": "start",
+        "title": "Course Start",
+        "type": "Start"
+      },
+      {
+        "id": "introduction",
+        "title": "Unit 1 · Programming Orientation",
+        "type": "Lesson"
+      },
+      {
+        "id": "basics",
+        "title": "Unit 2 · Variables & Logic",
+        "type": "Lesson"
+      },
+      {
+        "id": "assessment",
+        "title": "Unit Test 1 · Fundamentals",
+        "type": "Quiz"
+      },
+      {
+        "id": "advanced",
+        "title": "Extension · Problem Solving",
+        "type": "Lesson"
+      },
+      {
+        "id": "end",
+        "title": "Course Complete",
+        "type": "End"
+      }
+    ],
+    "matchedRules": [
+      {
+        "id": "rule-high-score",
+        "priority": 3,
+        "sourceModuleId": "assessment",
+        "name": "Route to advanced lesson",
+        "field": "quizScore",
+        "operator": "gte",
+        "value": 70,
+        "targetModuleId": "advanced",
+        "rationale": "A strong score unlocks the stretch lesson.",
+        "atModuleId": "assessment"
+      }
+    ],
+    "reasons": [
+      {
+        "from": "start",
+        "to": "introduction",
+        "text": "No rule matched, so the default connection continues to Unit 1 · Programming Orientation.",
+        "ruleId": null
+      },
+      {
+        "from": "introduction",
+        "to": "basics",
+        "text": "No rule matched, so the default connection continues to Unit 2 · Variables & Logic.",
+        "ruleId": null
+      },
+      {
+        "from": "basics",
+        "to": "assessment",
+        "text": "No rule matched, so the default connection continues to Unit Test 1 · Fundamentals.",
+        "ruleId": null
+      },
+      {
+        "from": "assessment",
+        "to": "advanced",
+        "text": "Route to advanced lesson: quiz score is at least 70 (learner: 80) → Extension · Problem Solving.",
+        "ruleId": "rule-high-score"
+      },
+      {
+        "from": "advanced",
+        "to": "end",
+        "text": "No rule matched, so the default connection continues to Course Complete.",
+        "ruleId": null
+      }
+    ],
+    "warnings": [],
+    "finalDestination": "Course Complete",
+    "validationWarnings": [],
+    "stepLimitReached": false
+  }
+]
